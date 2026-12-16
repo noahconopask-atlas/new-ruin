@@ -159,6 +159,9 @@ html,body{margin:0;height:100%;background:#020202;overflow:hidden;color:var(--fg
   .navrow{justify-content:space-between;gap:0}
   .brand{gap:10px}
 }
+#shop li.sup{flex-direction:row!important;align-items:baseline!important;gap:10px!important}
+#shop li.sup .ls{margin-top:0!important}
+#shop li .sl{color:var(--dim)}
 button.xbtn{padding:10px!important;line-height:0;background:none!important;flex:none}
 button.xbtn svg{display:block}
 button.xbtn:focus,button.xbtn:focus-visible{outline:none!important;color:#fff}
@@ -872,7 +875,7 @@ function renderShop(){
   $('shopIn').innerHTML=`<div class="meta">New Ruin / ArtifactArchive™</div>
     <h2>Releases</h2><ul>${P.releases.map(r=>`<li><span class="l"><span class="t">${esc(r.title)}</span><span class="n">${esc(r.kind)}</span></span><span class="sp"></span><span class="ls">${r.links.map(l=>lnk(l.label,l.url)).join('')}</span></li>`).join('')}</ul>
     <h2>Listen</h2><div class="icons">${P.listen.map(r=>r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener" aria-label="${esc(r.title)}" title="${esc(r.title)}">${LICONS[r.title]}</a>`:`<span class="off" title="${esc(r.title)} / Soon" aria-label="${esc(r.title)} / Soon">${LICONS[r.title]}</span>`).join('')}</div>
-    <h2>Support</h2><ul>${P.support.map(r=>`<li><span class="l"><span class="t ti">${SICONS[r.title]||''}${esc(r.title)}</span></span><span class="sp"></span><span class="ls">${lnk(r.label,r.url)}</span></li>`).join('')}</ul>
+    <h2>Support</h2><ul>${P.support.map(r=>`<li class="sup"><span class="t ti">${SICONS[r.title]||''}${esc(r.title)}</span><span class="sl" aria-hidden="true">/</span><span class="ls">${lnk(r.label,r.url)}</span></li>`).join('')}</ul>
     <h2>Follow</h2><div class="icons">${P.follow.map(r=>`<a href="${esc(r.url)}" target="_blank" rel="noopener" aria-label="${esc(r.title)}" title="${esc(r.title)}">${ICONS[r.title]||esc(r.title)}</a>`).join('')}</div>`}
 function openShop(){renderShop(); $('shop').classList.add('open'); $('shop').setAttribute('aria-hidden','false'); $('shop').scrollTop=0; $('bShopClose').focus()}
 function closeShop(){$('shop').classList.remove('open'); $('shop').setAttribute('aria-hidden','true');
