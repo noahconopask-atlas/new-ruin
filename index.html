@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#020202">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/AlteHaasGrotesk-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/AlteHaasGrotesk-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -159,6 +159,9 @@ html,body{margin:0;height:100%;background:#020202;overflow:hidden;color:var(--fg
   .navrow{justify-content:space-between;gap:0}
   .brand{gap:10px}
 }
+/* Type: Alte Haas Grotesk Bold, tracked tight, everywhere except body copy */
+body,body *{font-weight:700!important;letter-spacing:-.02em!important}
+#jr .note,#jr .note *,#panel p,#panel p *{font-weight:400!important;letter-spacing:normal!important}
 </style>
 </head>
 <body>
