@@ -849,7 +849,7 @@ function renderShop(){
   const P=PRODUCTS;
   $('shopIn').innerHTML=`<div class="meta">New Ruin / ArtifactArchive™</div>
     <h2>Releases</h2><ul>${P.releases.map(r=>`<li><span class="l"><span class="t">${esc(r.title)}</span><span class="n">${esc(r.kind)}</span></span><span class="sp"></span><span class="ls">${r.links.map(l=>lnk(l.label,l.url)).join('')}</span></li>`).join('')}</ul>
-    <h2>Support</h2><ul>${P.support.map(r=>`<li><span class="l"><span class="t ti">${SICONS[r.title]||''}${esc(r.title)}</span><span class="n">${esc(r.note)}</span></span><span class="sp"></span><span class="ls">${lnk(r.label,r.url)}</span></li>`).join('')}</ul>
+    <h2>Support</h2><ul>${P.support.map(r=>`<li><span class="l"><span class="t ti">${SICONS[r.title]||''}${esc(r.title)}</span></span><span class="sp"></span><span class="ls">${lnk(r.label,r.url)}</span></li>`).join('')}</ul>
     <h2>Follow</h2><div class="icons">${P.follow.map(r=>`<a href="${esc(r.url)}" target="_blank" rel="noopener" aria-label="${esc(r.title)}" title="${esc(r.title)}">${ICONS[r.title]||esc(r.title)}</a>`).join('')}</div>`}
 function openShop(){renderShop(); $('shop').classList.add('open'); $('shop').setAttribute('aria-hidden','false'); $('shop').scrollTop=0; $('bShopClose').focus()}
 function closeShop(){$('shop').classList.remove('open'); $('shop').setAttribute('aria-hidden','true');
