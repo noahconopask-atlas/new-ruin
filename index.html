@@ -11,15 +11,18 @@
 <meta name="theme-color" content="#020202">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/AlteHaasGrotesk-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'Alte Haas Grotesk';src:url(fonts/AlteHaasGrotesk-Regular.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Alte Haas Grotesk';src:url(fonts/AlteHaasGrotesk-Bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
 :root{--fg:rgba(236,236,236,.74);--dim:rgba(236,236,236,.36);--line:rgba(255,255,255,.16);
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:#020202;overflow:hidden;color:var(--fg);
-  font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;-webkit-font-smoothing:antialiased}
+  font-family:'Alte Haas Grotesk','Helvetica Neue',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 #grid,#wall{position:fixed;display:block}
 .vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(130% 95% at 50% 48%,transparent 52%,rgba(0,0,0,.78))}
 
@@ -132,7 +135,7 @@ html,body{margin:0;height:100%;background:#020202;overflow:hidden;color:var(--fg
 @media (max-width:640px){#shop li{flex-direction:column;align-items:flex-start;gap:6px} #shop li .l{flex-direction:column;gap:4px} #shop li .sp{display:none} #shop li .ls{margin-top:4px}}
 #panel .meta{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
 #panel h2{font-weight:500;font-size:15px;letter-spacing:.28em;text-transform:uppercase;color:#fff;margin:8px 0 34px}
-#panel p{font-size:15px;line-height:1.75;margin:0 0 1.5em;color:rgba(236,236,236,.88)}
+#panel p{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;line-height:1.75;margin:0 0 1.5em;color:rgba(236,236,236,.88)}
 #panel .x button{flex:none;padding:9px 12px;text-transform:uppercase;letter-spacing:.18em;font-size:10.5px}
 #panel nav button{text-transform:uppercase;letter-spacing:.14em;font-size:10.5px}
 #panel .x{position:fixed;top:calc(16px + env(safe-area-inset-top));right:calc(18px + env(safe-area-inset-right))}
